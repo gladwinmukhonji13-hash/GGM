@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message ✨</title>
+    <style>
+        :root {
+            --primary-pink: #ff85a2;
+            --secondary-pink: #f7cad0;
+            --text-color: #4a4a4a;
+            --bg-color: #fff0f3;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 90%;
+            width: 400px;
+            transition: all 0.3s ease;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.4;
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        button {
+            background-color: var(--primary-pink);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background-color: #ff5c8a;
+            transform: scale(1.05);
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .video-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--primary-pink);
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 2px solid var(--primary-pink);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="page-home" class="container fade-in">
+        <h1>BONJOUR 😌</h1>
+        <div class="button-group">
+            <button onclick="showPage('page-pattie-1')">For Pattie💞</button>
+            <button onclick="showPage('page-rachael-1')">For Rachael💕</button>
+        </div>
+    </div>
+
+    <div id="page-pattie-1" class="container hidden fade-in">
+        <h1>Hello Patricia, your best friend 𝐆𝐥𝐚𝐝𝐰𝐢𝐧✨, has a thru-message for you, do you accept?</h1>
+        <div class="button-group">
+            <button onclick="showPage('page-pattie-clocky-warn')">Of course ☺️</button>
+            <button onclick="showPage('page-pattie-rude')">Why should I 😝</button>
+        </div>
+    </div>
+
+    <div id="page-pattie-rude" class="container hidden fade-in">
+        <h1>Fuck you bitch 😂.</h1>
+        <div class="button-group">
+            <button onclick="showPage('page-pattie-1')">Go back very fast 🤌🏾😂</button>
+        </div>
+    </div>
+
+    <div id="page-pattie-clocky-warn" class="container hidden fade-in">
+        <h1>This message is dedicated to Clocky and should only be opened by him, or else 😈😂</h1>
+        <div class="button-group">
+            <button onclick="showPage('page-pattie-final')">I am Clocky</button>
+        </div>
+    </div>
+
+    <div id="page-pattie-final" class="container hidden fade-in">
+        <h1>Hello Clocky,</h1>
+        <p>It is I, your dear Patricia, I just wanted to tell you that I miss you so much and I'm very much grateful to have you in my life. The moments I've had with you have been priceless and that's so much appreciated. To us and to better days ahead 💗.</p>
+        <p>Yours Patricia 💞.</p>
+        <a href="https://youtu.be/2Vv-BfVoq4g?si=H7KuDsz7ufHAcwNm" target="_blank" class="video-link">📺 Click for your surprise</a>
+    </div>
+
+
+    <div id="page-rachael-1" class="container hidden fade-in">
+        <h1>Hello Rachael, your best friend 𝐆𝐥𝐚𝐝𝐰𝐢𝐧✨, has a thru-message for you, do you accept?</h1>
+        <div class="button-group">
+            <button onclick="showPage('page-rachael-petero-warn')">Definitely ☺️</button>
+            <button onclick="showPage('page-rachael-rude')">Piss off 😝</button>
+        </div>
+    </div>
+
+    <div id="page-rachael-rude" class="container hidden fade-in">
+        <h1>Kumamako 😂.</h1>
+        <div class="button-group">
+            <button onclick="showPage('page-rachael-1')">Go back this very moment 🤌🏾😂</button>
+        </div>
+    </div>
+
+    <div id="page-rachael-petero-warn" class="container hidden fade-in">
+        <h1>This message is dedicated to Petero and should only be opened by him, or else 😈😂</h1>
+        <div class="button-group">
+            <button onclick="showPage('page-rachael-final')">I am Petero</button>
+        </div>
+    </div>
+
+    <div id="page-rachael-final" class="container hidden fade-in">
+        <h1>Bonjour Peter,</h1>
+        <p>C'est ton amour, l'unique Rachael 💕. Je voulais simplement te dire que mon amour pour toi grandit chaque jour davantage. Tout en toi m'apaise : ta voix, tes yeux, ta présence. Merci infiniment de m'avoir choisie et de m'aimer. Je t'en suis profondément reconnaissante. À notre amour et à notre avenir ensemble 🥂❤️.</p>
+        <p>Ton amour, Rachael 💕.</p>
+        <a href="https://youtu.be/2Vv-BfVoq4g?si=H7KuDsz7ufHAcwNm" target="_blank" class="video-link">📺 Click for your surprise</a>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all containers
+            const containers = document.querySelectorAll('.container');
+            containers.forEach(container => {
+                container.classList.add('hidden');
+            });
+
+            // Show the requested container
+            const activePage = document.getElementById(pageId);
+            activePage.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
