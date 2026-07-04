@@ -1,177 +1,296 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Special Message ✨</title>
-    <style>
-        :root {
-            --primary-pink: #ff85a2;
-            --secondary-pink: #f7cad0;
-            --text-color: #4a4a4a;
-            --bg-color: #fff0f3;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A little something for Clafa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFF6EE;
+    --blush:#FFC6D3;
+    --coral:#FF8FA3;
+    --plum:#3B2440;
+    --gold:#F3B94F;
+    --soft-white:#FFFDFB;
+  }
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
-            overflow: hidden;
-        }
+  *{box-sizing:border-box;}
 
-        .container {
-            background: white;
-            padding: 2rem;
-            border-radius: 20px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-            max-width: 90%;
-            width: 400px;
-            transition: all 0.3s ease;
-        }
+  html,body{
+    margin:0;
+    padding:0;
+    height:100%;
+    font-family:'Poppins', sans-serif;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(255,198,211,0.55), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(243,185,79,0.35), transparent 50%),
+      var(--cream);
+    color:var(--plum);
+    overflow-x:hidden;
+  }
 
-        h1 {
-            font-size: 1.8rem;
-            margin-bottom: 1.5rem;
-            line-height: 1.4;
-        }
+  #app{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+  }
 
-        .button-group {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
+  .page{
+    width:100%;
+    max-width:480px;
+    text-align:center;
+    animation:fadeIn 0.6s ease both;
+  }
 
-        button {
-            background-color: var(--primary-pink);
-            color: white;
-            border: none;
-            padding: 12px 20px;
-            border-radius: 50px;
-            font-size: 1rem;
-            cursor: pointer;
-            transition: transform 0.2s, background-color 0.2s;
-            font-weight: 600;
-        }
+  @keyframes fadeIn{
+    from{opacity:0; transform:translateY(14px);}
+    to{opacity:1; transform:translateY(0);}
+  }
 
-        button:hover {
-            background-color: #ff5c8a;
-            transform: scale(1.05);
-        }
+  h1{
+    font-family:'Fredoka', sans-serif;
+    font-weight:600;
+    font-size:clamp(28px, 7vw, 42px);
+    margin:0 0 8px 0;
+    color:var(--plum);
+  }
 
-        button:active {
-            transform: scale(0.95);
-        }
+  p.sub{
+    font-size:16px;
+    color:#6a5570;
+    margin:0 0 36px 0;
+  }
 
-        .hidden {
-            display: none;
-        }
+  .emoji-hero{
+    font-size:96px;
+    line-height:1;
+    display:inline-block;
+    margin-bottom:18px;
+    transform-origin:70% 70%;
+  }
 
-        .video-link {
-            display: inline-block;
-            margin-top: 20px;
-            color: var(--primary-pink);
-            text-decoration: none;
-            font-weight: bold;
-            border-bottom: 2px solid var(--primary-pink);
-        }
+  .wave{
+    animation:wave 1.4s infinite;
+  }
 
-        .fade-in {
-            animation: fadeIn 0.5s ease-in;
-        }
+  @keyframes wave{
+    0%,60%,100%{transform:rotate(0deg);}
+    10%{transform:rotate(16deg);}
+    20%{transform:rotate(-8deg);}
+    30%{transform:rotate(16deg);}
+    40%{transform:rotate(-4deg);}
+    50%{transform:rotate(10deg);}
+  }
 
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    </style>
+  .shake-head{
+    animation:shakeHead 1s infinite;
+  }
+
+  @keyframes shakeHead{
+    0%,100%{transform:rotate(0deg);}
+    25%{transform:rotate(-14deg);}
+    75%{transform:rotate(14deg);}
+  }
+
+  button{
+    font-family:'Fredoka', sans-serif;
+    font-weight:500;
+    font-size:18px;
+    padding:16px 34px;
+    border-radius:999px;
+    border:none;
+    cursor:pointer;
+    background:linear-gradient(135deg, var(--coral), var(--blush));
+    color:var(--soft-white);
+    box-shadow:0 10px 24px rgba(255,143,163,0.4);
+    transition:transform 0.15s ease, box-shadow 0.15s ease;
+    margin:6px;
+  }
+
+  button:hover{
+    transform:translateY(-2px) scale(1.02);
+    box-shadow:0 14px 28px rgba(255,143,163,0.5);
+  }
+
+  button:active{
+    transform:translateY(0) scale(0.97);
+  }
+
+  button.ghost{
+    background:transparent;
+    color:var(--plum);
+    border:2px solid var(--plum);
+    box-shadow:none;
+  }
+
+  .btn-row{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:8px;
+  }
+
+  /* Gift box */
+  .gift-wrap{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:28px;
+  }
+
+  .gift-box{
+    font-size:110px;
+    cursor:pointer;
+    user-select:none;
+    animation:jiggle 0.6s infinite;
+    transition:transform 0.3s ease;
+  }
+
+  .gift-box.opened{
+    animation:popOpen 0.5s ease forwards;
+    cursor:default;
+  }
+
+  @keyframes jiggle{
+    0%,100%{transform:rotate(0deg) translateX(0);}
+    20%{transform:rotate(-6deg) translateX(-3px);}
+    40%{transform:rotate(5deg) translateX(3px);}
+    60%{transform:rotate(-4deg) translateX(-2px);}
+    80%{transform:rotate(3deg) translateX(2px);}
+  }
+
+  @keyframes popOpen{
+    0%{transform:scale(1) rotate(0deg);}
+    40%{transform:scale(1.35) rotate(-8deg);}
+    70%{transform:scale(1.15) rotate(4deg);}
+    100%{transform:scale(1.2) rotate(0deg);}
+  }
+
+  .tap-hint{
+    font-size:14px;
+    color:#8a7690;
+    letter-spacing:0.5px;
+  }
+
+  /* Letter */
+  .letter-card{
+    background:var(--soft-white);
+    border-radius:18px;
+    padding:34px 28px;
+    box-shadow:0 20px 50px rgba(59,36,64,0.15);
+    text-align:left;
+    font-family:'Caveat', cursive;
+    font-size:23px;
+    line-height:1.55;
+    color:#3d2645;
+    max-height:60vh;
+    overflow-y:auto;
+    animation:unfurl 0.7s ease both;
+    border:1px dashed var(--blush);
+  }
+
+  @keyframes unfurl{
+    from{opacity:0; transform:scaleY(0.85) translateY(-10px); transform-origin:top;}
+    to{opacity:1; transform:scaleY(1) translateY(0);}
+  }
+
+  .letter-card p{
+    margin:0 0 16px 0;
+  }
+
+  .signoff{
+    margin-top:6px;
+  }
+
+  .final-gesture{
+    margin-top:30px;
+    font-family:'Fredoka', sans-serif;
+    font-size:17px;
+    color:var(--plum);
+    font-weight:500;
+  }
+
+  .hearts{
+    font-size:13px;
+    margin-top:26px;
+    color:#c8a3ae;
+  }
+
+  ::-webkit-scrollbar{width:6px;}
+  ::-webkit-scrollbar-thumb{background:var(--blush); border-radius:6px;}
+
+  @media (prefers-reduced-motion: reduce){
+    .wave, .shake-head, .gift-box{animation:none;}
+  }
+</style>
 </head>
 <body>
 
-    <div id="page-home" class="container fade-in">
-        <h1>BONJOUR 😌</h1>
-        <div class="button-group">
-            <button onclick="showPage('page-pattie-1')">For Pattie💞</button>
-            <button onclick="showPage('page-rachael-1')">For Rachael💕</button>
-        </div>
+<div id="app"></div>
+
+<script>
+const app = document.getElementById('app');
+
+const SPOTIFY_URL = "https://open.spotify.com/track/1UNEuG9DYOWiikf00ayr52?si=Cwwj--DtSgC-9Eo8f-JwEA";
+
+function render(html){
+  app.innerHTML = `<div class="page">${html}</div>`;
+}
+
+function goHello(){
+  render(`
+    <div class="emoji-hero wave">👋</div>
+    <h1>Hello Clafa 🤗!!!</h1>
+    <p class="sub">There's something for you...</p>
+    <button onclick="goSurprise()">Heyyyy🤭</button>
+  `);
+}
+
+function goSurprise(){
+  render(`
+    <h1>Here's your surprise 😌</h1>
+    <p class="sub">Two roads. Choose wisely.</p>
+    <div class="btn-row">
+      <button onclick="goGiftReveal()">Where 👀</button>
+      <button class="ghost" onclick="goRefuse()">I don't want it 🙂‍↔️</button>
     </div>
+  `);
+}
 
-    <div id="page-pattie-1" class="container hidden fade-in">
-        <h1>Hello Patricia, your best friend 𝐆𝐥𝐚𝐝𝐰𝐢𝐧✨, has a thru-message for you, do you accept?</h1>
-        <div class="button-group">
-            <button onclick="showPage('page-pattie-clocky-warn')">Of course ☺️</button>
-            <button onclick="showPage('page-pattie-rude')">Why should I 😝</button>
-        </div>
+function goRefuse(){
+  render(`
+    <div class="emoji-hero shake-head">🙅🏽</div>
+    <h1>Na-ah ☝🏽</h1>
+    <p class="sub">I don't take no for an answer.</p>
+    <button onclick="goSurprise()">Go back 😪</button>
+  `);
+}
+
+function goGiftReveal(){
+  render(`
+    <div class="gift-wrap">
+      <h1>Tap it 👀</h1>
+      <div class="gift-box" id="giftBox" onclick="openGift()">🎁</div>
+      <p class="tap-hint">it won't stop shaking until you do</p>
     </div>
+  `);
+}
 
-    <div id="page-pattie-rude" class="container hidden fade-in">
-        <h1>Fuck you bitch 😂.</h1>
-        <div class="button-group">
-            <button onclick="showPage('page-pattie-1')">Go back very fast 🤌🏾😂</button>
-        </div>
-    </div>
+function openGift(){
+  const box = document.getElementById('giftBox');
+  box.classList.remove('gift-box');
+  box.classList.add('gift-box','opened');
+  box.onclick = null;
+  setTimeout(goLetter, 550);
+}
 
-    <div id="page-pattie-clocky-warn" class="container hidden fade-in">
-        <h1>This message is dedicated to Clocky and should only be opened by him, or else 😈😂</h1>
-        <div class="button-group">
-            <button onclick="showPage('page-pattie-final')">I am Clocky</button>
-        </div>
-    </div>
-
-    <div id="page-pattie-final" class="container hidden fade-in">
-        <h1>Hello Clocky,</h1>
-        <p>It is I, your dear Patricia, I just wanted to tell you that I miss you so much and I'm very much grateful to have you in my life. The moments I've had with you have been priceless and that's so much appreciated. To us and to better days ahead 💗.</p>
-        <p>Yours Patricia 💞.</p>
-        <a href="https://youtu.be/2Vv-BfVoq4g?si=H7KuDsz7ufHAcwNm" target="_blank" class="video-link">📺 Click for your surprise</a>
-    </div>
-
-
-    <div id="page-rachael-1" class="container hidden fade-in">
-        <h1>Hello Rachael, your best friend 𝐆𝐥𝐚𝐝𝐰𝐢𝐧✨, has a thru-message for you, do you accept?</h1>
-        <div class="button-group">
-            <button onclick="showPage('page-rachael-petero-warn')">Definitely ☺️</button>
-            <button onclick="showPage('page-rachael-rude')">Piss off 😝</button>
-        </div>
-    </div>
-
-    <div id="page-rachael-rude" class="container hidden fade-in">
-        <h1>Kumamako 😂.</h1>
-        <div class="button-group">
-            <button onclick="showPage('page-rachael-1')">Go back this very moment 🤌🏾😂</button>
-        </div>
-    </div>
-
-    <div id="page-rachael-petero-warn" class="container hidden fade-in">
-        <h1>This message is dedicated to Petero and should only be opened by him, or else 😈😂</h1>
-        <div class="button-group">
-            <button onclick="showPage('page-rachael-final')">I am Petero</button>
-        </div>
-    </div>
-
-    <div id="page-rachael-final" class="container hidden fade-in">
-        <h1>Bonjour Peter,</h1>
-        <p>C'est ton amour, l'unique Rachael 💕. Je voulais simplement te dire que mon amour pour toi grandit chaque jour davantage. Tout en toi m'apaise : ta voix, tes yeux, ta présence. Merci infiniment de m'avoir choisie et de m'aimer. Je t'en suis profondément reconnaissante. À notre amour et à notre avenir ensemble 🥂❤️.</p>
-        <p>Ton amour, Rachael 💕.</p>
-        <a href="https://youtu.be/2Vv-BfVoq4g?si=H7KuDsz7ufHAcwNm" target="_blank" class="video-link">📺 Click for your surprise</a>
-    </div>
-
-    <script>
-        function showPage(pageId) {
-            // Hide all containers
-            const containers = document.querySelectorAll('.container');
-            containers.forEach(container => {
-                container.classList.add('hidden');
-            });
-
-            // Show the requested container
-            const activePage = document.getElementById(pageId);
-            activePage.classList.remove('hidden');
-        }
-    </script>
-</body>
-</html>
+function goLetter(){
+  render(`
+    <div class="letter-card">
+      <p>Dear Clafa💞,</p>
+      <p>It's a litt
